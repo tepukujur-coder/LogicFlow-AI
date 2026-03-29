@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LogicFlow AI - Stop Working for Your Business</title>
+    <meta name="description" content="We build custom AI Agents & Automations for Real Estate & Beyond. Let AI work for you.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Abstract Tech Background Elements -->
+    <div class="cyber-grid"></div>
+    <div class="glow-orb" style="top: -10%; left: -10%;"></div>
+    <div class="glow-orb" style="bottom: -10%; right: -10%; background: radial-gradient(circle, rgba(0,85,255,0.15) 0%, rgba(0,0,0,0) 70%);"></div>
+
+    <header class="navbar">
+        <div class="logo">LogicFlow <span>AI</span></div>
+    </header>
+
+    <main class="hero-section">
+        <div class="hero-content">
+            <h1 class="headline fade-in" style="animation-delay: 0.1s;">Stop Working for Your Business. <br><span class="highlight">Let AI Work for You.</span></h1>
+            <p class="sub-headline fade-in" style="animation-delay: 0.3s;">We build custom AI Agents & Automations for Real Estate & Beyond.</p>
+            <button id="open-audit-btn" class="glow-btn fade-in" style="animation-delay: 0.5s;">Get a Free AI Audit</button>
+        </div>
+    </main>
+
+    <!-- Modal Form -->
+    <div id="audit-modal" class="modal">
+        <div class="modal-content">
+            <span id="close-modal-btn" class="close-btn">&times;</span>
+            <div class="modal-header">
+                <h2>Get Your Free AI Audit</h2>
+                <p>Complete the form below to discover how much time and money AI can save your business.</p>
+            </div>
+            <form id="audit-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" required placeholder="Enter your full name">
+                </div>
+                <div class="form-group">
+                    <label for="businessType">Business Type</label>
+                    <input type="text" id="businessType" required placeholder="e.g. Real Estate, E-commerce, Agency">
+                </div>
+                <div class="form-group">
+                    <label for="whatsapp">WhatsApp Number</label>
+                    <input type="tel" id="whatsapp" required placeholder="+91 00000 00000">
+                </div>
+                <div class="form-group">
+                    <label for="automationNeeds">What do you want to automate?</label>
+                    <textarea id="automationNeeds" rows="3" required placeholder="Describe your current manual tasks (e.g., lead qualification, appointment booking)..."></textarea>
+                </div>
+                <button type="submit" class="glow-btn submit-btn">Request Audit</button>
+                <p id="form-status" class="form-status"></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
